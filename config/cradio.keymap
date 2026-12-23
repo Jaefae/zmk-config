@@ -190,11 +190,12 @@
             >;
         };
 
+        // Studio unlock (for KeyPeek) can't go bottom-right: that key is held to be here.
         sys_layer {
             bindings = <
 &sys_reset   &trans  &trans  &trans      &bt BT_SEL 0    &trans  &trans  &trans  &trans  &sys_reset
-&bootloader  &trans  &trans  &trans      &bt BT_SEL 1    &trans  &trans  &trans  &trans  &bootloader
-&trans       &trans  &trans  &bt BT_CLR  &bt BT_SEL 2    &trans  &trans  &trans  &trans  &studio_unlock
+&bootloader  &trans  &studio_unlock  &trans  &bt BT_SEL 1  &trans  &trans  &trans  &trans  &bootloader
+&trans       &trans  &trans  &bt BT_CLR  &bt BT_SEL 2    &trans  &trans  &trans  &trans  &trans
                              &trans      &trans          &trans  &trans
             >;
         };

@@ -30,6 +30,8 @@ Hold SYM and NAV together.
 ### SYS
 Reset, bootloader, Bluetooth select/clear and the Studio unlock key. Reached from the bottom-right key of NAV.
 
+To unlock for KeyPeek: hold the right outer thumb, hold `/`, tap `D`.
+
 ![SYS](keymap-drawer/cradio-sys.svg)
 
 ## Combos
