@@ -164,7 +164,7 @@
             bindings = <
 &kp TILDE   &kp CARET      &kp PERCENT  &kp PIPE        &kp BACKSLASH    &kp LESS_THAN  &kp GREATER_THAN  &kp LEFT_BRACKET   &kp RIGHT_BRACKET  &kp DOUBLE_QUOTES
 &kp EXCLAMATION &kp AMPERSAND &kp ASTERISK &kp MINUS    &kp EQUAL        &kp LEFT_PARENTHESIS &kp RIGHT_PARENTHESIS &kp LEFT_BRACE &kp RIGHT_BRACE &kp SQT
-&kp AT_SIGN &kp HASH       &kp DOLLAR   &kp UNDERSCORE  &kp PLUS         &kp COLON      &kp SEMICOLON    &kp COMMA          &kp DOT            &kp QUESTION
+&kp AT_SIGN &kp HASH       &kp DOLLAR   &kp UNDERSCORE  &kp PLUS         &kp COLON      &kp SEMICOLON    &kp GRAVE          &kp DOT            &kp QUESTION
                                         &trans          &trans           &trans         &trans
             >;
         };

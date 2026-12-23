@@ -38,6 +38,7 @@ parse_config:
     UP: ↑
     DOWN: ↓
     TILDE: '~'
+    GRAVE: '`'
     CARET: '^'
     PERCENT: '%'
     PIPE: '|'
